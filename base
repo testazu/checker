@@ -1,0 +1,7 @@
+{
+  "urls": ["https://api.subr1.ir", "https://rubing2.store", "https://digiso.space", "https://api.pn01.fun"],
+  "ips": {
+    "*": ["185.143.233.65", "185.143.234.65"],
+    "rubing2.store": ["185.143.233.65", "185.143.234.65"]
+  }
+}
